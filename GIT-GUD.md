@@ -3,7 +3,7 @@ Pun intended.
 ## Always pull with rebasing
     git config --global branch.autosetuprebase always
 
-## Always merge with rebasing
+## Always merge with fast forward
 
 ##### Disable merge commits
     git config --global merge.ff only
