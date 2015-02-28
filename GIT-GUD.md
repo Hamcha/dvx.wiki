@@ -11,5 +11,6 @@ Pun intended.
 ##### Merging pull requests
     git checkout -b <branch>
     git pull <remote> <branch>
+    [IF NEEDED] git rebase master
     git checkout master
     git merge <branch>
